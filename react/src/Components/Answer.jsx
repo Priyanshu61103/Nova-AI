@@ -43,7 +43,7 @@ const Answer = () => {
     }, "12000");
 
     const ai = new GoogleGenAI({
-      apiKey: "AIzaSyBoqrd0CC70byqV_1yS6a5RZ9PrcmB5Kqg",
+      apiKey: "API KEY",
     });
     const main = async () => {
       const response = await ai.models.generateContent({
