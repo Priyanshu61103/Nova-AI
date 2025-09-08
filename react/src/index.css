@@ -1,0 +1,20 @@
+body{
+    background-color: #252422;
+}
+
+::placeholder{
+    color:rgb(179, 179, 179);
+}
+.homeText{
+    font-weight: 600;
+    background:-webkit-linear-gradient(20deg,#fafafa,#555551);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.searchicon{
+   filter:invert(100%);
+}
+
+
+@import "tailwindcss";
